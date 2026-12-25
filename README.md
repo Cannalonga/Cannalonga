@@ -7,9 +7,10 @@ Sou dev estudante e uso este espaço para aprender, experimentar ideias e compar
 - **TypeScript e JavaScript** com React e Next.js para projetos web
 - **Tailwind CSS** para interfaces
 - **Node.js** e Express para APIs e aplicações de backend
+- **PostgreSQL, Supabase e Prisma** em estudos de backend e persistência
+- **Redis** em projetos e estudos de backend
 - **Tauri** para aplicações desktop
-- **Supabase** e PostgreSQL em estudos de backend e persistência
-- **Vitest** e Jest para testes
+- **Vitest, Jest e Playwright** para testes
 
 Essas tecnologias aparecem em diferentes projetos meus; sigo aprendendo e aprofundando cada uma delas.
 
